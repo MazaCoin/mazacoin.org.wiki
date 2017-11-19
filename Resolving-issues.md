@@ -11,7 +11,7 @@ directly on the host if you have all the correct ruby dependencies installed.
 
 ### Error
   ```
-  stonelayer:mazacoin.org guruvan$ docker run -it --rm -v $(pwd):/srv/jekyll jekyll/builder jekyll build
+  $ docker run -it --rm -v $(pwd):/srv/jekyll jekyll/builder jekyll build
   Fetching gem metadata from https://rubygems.org/..............
   Fetching gem metadata from https://rubygems.org/..
   Resolving dependencies...
