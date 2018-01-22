@@ -157,11 +157,13 @@ Want to mine MAZA? Check out these pools:
 
 ### More Information:
 
-*These wiki pages need contributors!*
+*These wiki pages need contributors to update them!*
 
-[MAZA Wikipedia page](https://en.wikipedia.org/wiki/MazaCoin)
+[Wikipedia](https://en.wikipedia.org/wiki/MazaCoin)
 
-[MAZA bitcoinwiki page](https://en.bitcoinwiki.org/wiki/MazaCoin)
+[Bitcoinwiki](https://en.bitcoinwiki.org/wiki/MazaCoin)
+
+[Everipedia](https://everipedia.org/wiki/MazaCoin/)
 
 
 ## Other
