@@ -1,0 +1,177 @@
+# MAZA Community Directory
+
+Here is a list of everything MAZA!  Community links, social media, wallets, exchanges, & more!  If you see that something is missing, let us know.
+
+## Learn more about MAZA:
+
+### Official Website:
+
+Download the current MAZA software here:
+
+https://mazacoin.org
+
+
+### YouTube Videos
+
+[What is MAZA?](https://www.youtube.com/watch?v=o_ISpsRwDc0)
+
+[MAZA Review](https://www.youtube.com/watch?v=96joy-iQxh4&feature=youtu.be)
+
+
+## Social
+
+[MAZAtribe](https://t.me/mazatribe) - This is our main working group on Telegram - Come join us! - This public group is connected to MAZA on Discord & IRC.
+
+[MAZAhams](https://t.me/mazamemes) - The MAZA Hats & Memes Society. This group is dedicated to Hats, Memes, and MAZA swag. Open Bazaar store in progress. Join us for more info!
+
+
+### Discord
+
+[MAZA](https://discordapp.com/invite/QEhC36) - This channel is connected to our MAZAtribe group on Telegram.
+
+
+### Freenode IRC
+
+[#maza](https://kiwiirc.com/client/chat.freenode.net/?nick=maza|?&theme=cli#maza) - This channel is connected to the MAZAtribe group on Telegram & MAZA channel on Discord.
+
+
+### Twitter
+
+[@MazaCoin](https://twitter.com/MazaCoin) - Official MAZA account 
+
+[@mazatribe](https://twitter.com/mazatribe) - The MAZA Community - that means YOU! :)
+
+[@mazaclubMZC](https://twitter.com/mazaclubMZC) - MAZA products & services
+
+
+### Facebook
+
+[Maza Coin](https://www.facebook.com/mazacoin/) - Official Facebook page
+
+[Mazacoin](https://www.facebook.com/groups/mzctoday/) - MAZA Public Group
+
+
+## Developers
+
+### GitHub
+
+If you are a developer and would like to contribute to MAZA, please join us on GitHub!  :) 
+
+[MAZA GitHub Repo](https://github.com/MazaCoin/maza)
+
+OR join us in our main group on Telegram [here](https://t.me/mazatribe) and ask how you can help!
+
+
+## Wallets
+
+
+### Desktop Wallets
+
+MAZA-qt and mazad v0.10.2 are available for download on the mazacoin.org website [here](https://www.mazacoin.org/docs/2016/10/16/downloading-maza-via-ipfs/) - Recommended for experienced users only.
+
+### Mobile Wallets 
+
+[MAZAcoin Wallet](https://play.google.com/store/apps/details?id=cc.mazacoin.wallet&hl=en) - Available for Android.  This wallet is NOT recommended for high transaction users.
+
+### Multi Coin Wallets
+
+[UberPay](http://uberpay.io) - Available for desktop, android, & iOS
+
+### Paper Wallets
+
+*Safeguard your paper wallet!  Laminate it and store in a dry, dark, fireproof location.  When spending the funds on your paper wallet, be sure to spend it all at once as there is no change address!!*
+
+https://walletgenerator.net/?currency=mazacoin
+
+https://github.com/mazacoin/mazacoinpaperwallet
+
+
+## Buy & Sell MAZA
+
+### Exchanges
+
+[Cryptopia](https://www.cryptopia.co.nz/Exchange/?market=MZC_BTC)
+
+*Cryptopia PSA: Cryptopia does not pay miner fees properly.  Larger withdrawls have been known to fail because the miners don't accept that large of a txn without fees.  Withdraw in smaller amounts to avoid this problem.*
+
+
+### Merchants
+
+*If you are a merchant/business that accepts MAZA, please let us know and we'll add you to the list.*
+
+### Buy MAZA Promotional Items
+
+MAZA Hats & Memes Society OpenBazaar2 store: ob://QmcyDzhJDgkXpQxwJ1kNyYypQdNwC3S2VAWgdHjfo49Hdm - Here you can find a variety of MAZA swag including Hats, T-Shirts, stickers, & more!
+
+Browse OB2 on the Web: https://blockbooth.com/store/QmcyDzhJDgkXpQxwJ1kNyYypQdNwC3S2VAWgdHjfo49Hdm
+
+
+[Aurum Shield](https://holvi.com/shop/aurumshield/) - Here you can find handcrafted Wooden MAZA Wallets & Silver MAZA coins.
+
+
+## Resources
+
+### Block Explorers
+
+[mazacha.in](http://mazacha.in) - official MAZA block explorer
+
+[CryptoADHD](http://explorer.cryptoadhd.com:2750/chain/Mazacoin)
+
+[Coinpayments](http://explorer.coinpayments.net/index.php?chain=11)
+
+
+### Exchange Rates / Charts
+
+[Coingecko](https://www.coingecko.com/en/coins/mazacoin)
+
+[CoinWarz](https://www.coinwarz.com/cryptocurrency/coins/mazacoin)
+
+[Coinpress](https://coinpress.io/cointable/coin/MZC)
+
+[Coinmarketcap](https://coinmarketcap.com/currencies/mazacoin/)
+
+[WhatToMine](https://whattomine.com/coins/70-mzc-sha-256)
+
+### Mining Pools
+
+Want to mine MAZA? Check out these pools:
+
+[CryptoADHD](http://maza.cryptoadhd.com/)
+
+[CoinStop](https://mzc.coinstop.me/)
+
+[803POOL](https://pool.803mine.com/getting_started)
+
+[https://mzc.thecoin.pw/](https://mzc.thecoin.pw/)
+
+
+### MAZA Graphics
+
+*All images via imgur.com*
+
+[Official MAZA Logos](https://imgur.com/a/4d60V)
+
+[MAZA memes](https://imgur.com/a/P7kWo)
+
+[MAZA Promotional Images](https://imgur.com/a/UmMYN)
+
+### More Information:
+
+*These wiki pages need contributors!*
+
+[MAZA Wikipedia page](https://en.wikipedia.org/wiki/MazaCoin)
+
+[MAZA bitcoinwiki page](https://en.bitcoinwiki.org/wiki/MazaCoin)
+
+
+## Other
+
+### Gambling
+
+[Mazadice](https://mazadice.kranzworthmedia.com)
+
+### Faucets
+
+http://explorer.coinpayments.net/faucet.php?chain=11
+
+
