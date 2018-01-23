@@ -92,7 +92,7 @@ https://github.com/mazacoin/mazacoinpaperwallet
 
 [Cryptopia](https://www.cryptopia.co.nz/Exchange/?market=MZC_BTC)
 
-*Cryptopia PSA: Cryptopia does not pay miner fees properly.  Larger withdrawls have been known to fail because the miners don't accept that large of a txn without fees.  Withdraw in smaller amounts to avoid this problem.*
+*Cryptopia PSA: Cryptopia does not pay miner fees properly.  Larger withdrawals have been known to fail because the miners don't accept that large of a txn without fees.  Withdraw in smaller amounts to avoid this problem.*
 
 
 ### Merchants
