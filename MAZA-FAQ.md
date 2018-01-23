@@ -54,6 +54,9 @@ Maza is intended as a peer to peer electronic cash token.
 ### **How do I mine MAZA?**
 
 
+## MAZA Economics
+
+### **What does it mean to be a currency for a sovereign tribe?**
 
 
 ## Basic Coin Statistics
