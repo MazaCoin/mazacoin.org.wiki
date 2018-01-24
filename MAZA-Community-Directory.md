@@ -67,7 +67,7 @@ OR join us in our main group on Telegram [here](https://t.me/mazatribe) and ask 
 
 ### Desktop Wallets
 
-MAZA-qt and mazad v0.10.2 are available for download on the mazacoin.org website [here](https://www.mazacoin.org/docs/2016/10/16/downloading-maza-via-ipfs/) - Recommended for experienced users only.
+maza-qt and mazad v0.10.2 are available for download on the mazacoin.org website [here](https://www.mazacoin.org/docs/2016/10/16/downloading-maza-via-ipfs/) - Recommended for experienced users only.
 
 ### Mobile Wallets 
 
