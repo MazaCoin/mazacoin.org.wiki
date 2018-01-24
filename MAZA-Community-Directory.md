@@ -27,7 +27,7 @@ https://mazacoin.org
 
 ### Discord
 
-[MAZA](https://discordapp.com/invite/QEhC36) - This channel is connected to our MAZAtribe group on Telegram.
+[MAZA](https://discord.gg/muBe22n) - This channel is connected to our MAZAtribe group on Telegram.
 
 
 ### Freenode IRC
