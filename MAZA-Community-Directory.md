@@ -146,6 +146,12 @@ Want to mine MAZA? Check out these pools:
 
 [TheCoin.pw](https://mzc.thecoin.pw/)
 
+[multipool.us](https://www.multipool.us/dashboard/pool/mzc)
+
+[mining.securepayment.cc](http://mining.securepayment.cc/pools/mazacoin/)
+
+[iSpace](http://www.ispace.co.uk/coindetails/?coin=mzc&id=12)
+
 
 ### MAZA Graphics
 
