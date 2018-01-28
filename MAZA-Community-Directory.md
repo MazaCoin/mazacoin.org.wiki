@@ -152,6 +152,8 @@ Want to mine MAZA? Check out these pools:
 
 [iSpace](http://www.ispace.co.uk/coindetails/?coin=mzc&id=12)
 
+[YiiMP-Infernopool](https://yiimp.infernopool.com/site/block?id=686)
+
 
 ### MAZA Graphics
 
