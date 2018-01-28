@@ -178,6 +178,11 @@ Want to mine MAZA? Check out these pools:
 
 ## Other
 
+
+### Earn
+
+[earncrypto.com](https://www.earncrypto.com/index.php) - "Earn Cryptocurrency by completing small tasks, performing data entry jobs, interacting with ads, and more."
+
 ### Gambling
 
 [Mazadice](https://mazadice.kranzworthmedia.com)
