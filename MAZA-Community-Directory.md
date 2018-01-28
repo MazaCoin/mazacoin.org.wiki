@@ -186,4 +186,6 @@ Want to mine MAZA? Check out these pools:
 
 http://explorer.coinpayments.net/faucet.php?chain=11
 
+http://faucet.securepayment.cc/mzc/
+
 
