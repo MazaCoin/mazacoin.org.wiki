@@ -144,7 +144,7 @@ Want to mine MAZA? Check out these pools:
 
 [803POOL](https://pool.803mine.com/getting_started)
 
-[https://mzc.thecoin.pw/](https://mzc.thecoin.pw/)
+[TheCoin.pw](https://mzc.thecoin.pw/)
 
 
 ### MAZA Graphics
