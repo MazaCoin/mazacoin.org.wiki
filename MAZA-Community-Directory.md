@@ -95,7 +95,6 @@ https://github.com/mazacoin/mazacoinpaperwallet
 
 *Cryptopia PSA: Cryptopia does not pay miner fees properly.  Larger withdrawals have been known to fail because the miners don't accept that large of a txn without fees.  Withdraw in smaller amounts to avoid this problem.*
 
-[COINLIB](https://coinlib.io/coin/MZC/MazaCoin)
 
 ### Merchants
 
@@ -129,6 +128,8 @@ Browse OB2 on the Web: https://blockbooth.com/store/QmcyDzhJDgkXpQxwJ1kNyYypQdNw
 [CoinWarz](https://www.coinwarz.com/cryptocurrency/coins/mazacoin)
 
 [Coinpress](https://coinpress.io/cointable/coin/MZC)
+
+[COINLIB](https://coinlib.io/coin/MZC/MazaCoin)
 
 [Coinmarketcap](https://coinmarketcap.com/currencies/mazacoin/)
 
