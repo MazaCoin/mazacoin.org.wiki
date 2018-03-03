@@ -17,6 +17,7 @@ https://mazacoin.org
 
 [MAZA Review](https://www.youtube.com/watch?v=96joy-iQxh4&feature=youtu.be)
 
+[Wasu Dute CONFIRMS MAZA is Great Sioux Nation Currency- with Payu Harris](https://www.youtube.com/watch?time_continue=4&v=EXRrKgQZpOA)
 
 ## Social
 
@@ -94,6 +95,7 @@ https://github.com/mazacoin/mazacoinpaperwallet
 
 *Cryptopia PSA: Cryptopia does not pay miner fees properly.  Larger withdrawals have been known to fail because the miners don't accept that large of a txn without fees.  Withdraw in smaller amounts to avoid this problem.*
 
+[COINLIB](https://coinlib.io/coin/MZC/MazaCoin)
 
 ### Merchants
 
