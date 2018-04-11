@@ -4,11 +4,13 @@ Here is a list of everything MAZA!  Community links, social media, wallets, exch
 
 ## Learn more about MAZA:
 
-### Official Website:
-
-Download the current MAZA software here:
+### Websites:
 
 https://mazacoin.org
+
+http://mazacoin.net/
+
+https://maza.news/
 
 
 ### YouTube Videos
