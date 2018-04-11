@@ -21,6 +21,8 @@ https://mazacoin.org
 
 ## Social
 
+### Telegram
+
 [MAZAtribe](https://t.me/mazatribe) - This is our main working group on Telegram - Come join us! - This public group is connected to MAZA on Discord & IRC.
 
 [MAZAhams](https://t.me/mazamemes) - The MAZA Hats & Memes Society. This group is dedicated to Hats, Memes, and MAZA swag. Open Bazaar store in progress. Join us for more info!
@@ -50,6 +52,10 @@ https://mazacoin.org
 [Maza Coin](https://www.facebook.com/mazacoin/) - Official Facebook page
 
 [Mazacoin](https://www.facebook.com/groups/mzctoday/) - MAZA Public Group
+
+### Instagram
+
+[Mazacoin](https://www.instagram.com/mazacoin/)
 
 
 ## Developers
