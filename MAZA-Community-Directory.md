@@ -143,6 +143,8 @@ Browse OB2 on the Web: https://blockbooth.com/store/QmcyDzhJDgkXpQxwJ1kNyYypQdNw
 
 [CoinMarkets](http://www.coinmarkets.co.uk/mazacoin-market-cap/)
 
+[COINOXO](https://www.coinoxo.com/charts/MZC/)
+
 [WhatToMine](https://whattomine.com/coins/70-mzc-sha-256)
 
 ### Mining Pools
