@@ -21,6 +21,8 @@ https://maza.news/
 
 [Wasu Dute CONFIRMS MAZA is Great Sioux Nation Currency- with Payu Harris](https://www.youtube.com/watch?time_continue=4&v=EXRrKgQZpOA)
 
+[MAZA now on Trovemat ATM!](https://www.youtube.com/watch?v=gm5iCwkntVA&feature=youtu.be)
+
 ## Social
 
 ### Telegram
