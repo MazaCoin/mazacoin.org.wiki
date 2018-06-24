@@ -106,7 +106,7 @@ https://github.com/mazacoin/mazacoinpaperwallet
 *Cryptopia PSA: Cryptopia does not pay miner fees properly.  Larger withdrawals have been known to fail because the miners don't accept that large of a txn without fees.  Withdraw in smaller amounts to avoid this problem.*
 
 
-### Merchants
+### Merchants & Services
 
 *If you are a merchant/business that accepts MAZA, please let us know and we'll add you to the list.*
 
