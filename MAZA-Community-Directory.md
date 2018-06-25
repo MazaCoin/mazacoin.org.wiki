@@ -68,7 +68,7 @@ https://maza.news/
 
 If you are a developer and would like to contribute to MAZA, please join us on GitHub!  :) 
 
-[MAZA GitHub Repo](https://github.com/MazaCoin)
+[MAZA GitHub Repo](https://github.com/MazaCoin/maza/)
 
 OR join us in our main group on Telegram [here](https://t.me/mazatribe) and ask how you can help!
 
