@@ -41,7 +41,7 @@ Please see the above answer.  In general Mazans are more interested in the purch
 
 ### **Where can I learn more about MAZA?**
 
-This FAQ is a good place to start.  You can find the MAZA Community Directory [here](https://www.reddit.com/r/mazacoin/wiki/mazacoin_community_directory). This is a list of everything related to Maza.  This includes the official website & block explorer, wallets, exchanges, mining pools, social media links & more.  If you still have questions about Maza, please feel free to join us on Telegram in [MAZAtribe](https://t.me/mazatribe). 
+This FAQ is a good place to start.  You can find the MAZA Community Directory [here](https://www.reddit.com/r/mazacoin/wiki/mazacoin_community_directory). This is a list of everything related to Maza.  This includes websites & block explorers, wallets, exchanges, mining pools, social media links & more.  If you still have questions about Maza, please feel free to join us on Telegram in [MAZAtribe](https://t.me/mazatribe). 
 
 ### **What is MAZA primarily used for?**
 
