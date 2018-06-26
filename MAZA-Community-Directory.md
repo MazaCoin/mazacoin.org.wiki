@@ -53,7 +53,9 @@ https://maza.news/
 
 ### Facebook
 
-[Maza Coin](https://www.facebook.com/mazacoin/) - Official Facebook page
+[Maza Coin](https://www.facebook.com/mazacoin/) - Facebook page
+
+[MazaCoin for Sovereign Tribes](https://www.facebook.com/MazaTribe/) - Facebook page
 
 [Mazacoin](https://www.facebook.com/groups/mzctoday/) - MAZA Public Group
 
