@@ -140,15 +140,17 @@ Browse OB2 on the Web: https://blockbooth.com/store/QmcyDzhJDgkXpQxwJ1kNyYypQdNw
 
 ### Exchange Rates / Charts
 
-[Coingecko](https://www.coingecko.com/en/coins/mazacoin)
+[Coinmarketcap](https://coinmarketcap.com/currencies/mazacoin/)
 
 [CoinWarz](https://www.coinwarz.com/cryptocurrency/coins/mazacoin)
+
+[Coingecko](https://www.coingecko.com/en/coins/mazacoin)
 
 [Coinpress](https://coinpress.io/cointable/coin/MZC)
 
 [COINLIB](https://coinlib.io/coin/MZC/MazaCoin)
 
-[Coinmarketcap](https://coinmarketcap.com/currencies/mazacoin/)
+[WalletInvestor](https://walletinvestor.com/currency/maza-2)
 
 [CoinMarkets](http://www.coinmarkets.co.uk/mazacoin-market-cap/)
 
