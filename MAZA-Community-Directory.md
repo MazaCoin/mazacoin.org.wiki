@@ -131,6 +131,8 @@ Browse OB2 on the Web: https://blockbooth.com/store/QmcyDzhJDgkXpQxwJ1kNyYypQdNw
 
 [CryptoADHD](http://explorer.cryptoadhd.com:2750/chain/Mazacoin)
 
+[Prohashing](https://prohashing.com/explorer/Mazacoin/)
+
 [Coinpayments](http://explorer.coinpayments.net/index.php?chain=11)
 
 
