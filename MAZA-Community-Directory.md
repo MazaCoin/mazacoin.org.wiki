@@ -103,11 +103,13 @@ https://github.com/mazacoin/mazacoinpaperwallet
 
 ### Exchanges
 
-[Cryptopia](https://www.cryptopia.co.nz/Exchange/?market=MZC_BTC)
+*Use caution and do your own research while using custodial exchanges or any third party money transmitter! Do not store your funds on the exchange longterm!  Remember, if you do not have the private keys to your cryptocurrency, then it is not currently under your control!*
 
-*Cryptopia PSA: Cryptopia does not pay miner fees properly.  Larger withdrawals have been known to fail because the miners don't accept that large of a txn without fees.  Withdraw in smaller amounts to avoid this problem.*
+[Cryptopia](https://www.cryptopia.co.nz/Exchange/?market=MAZA_BTC)
 
 [Bisq](https://markets.bisq.network/?market=maza_btc)
+
+[coinswitch.co](https://coinswitch.co/) - Buy Maza  here with your credit card.
 
 ### Merchants & Services
 
