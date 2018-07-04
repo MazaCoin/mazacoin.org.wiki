@@ -115,6 +115,8 @@ https://github.com/mazacoin/mazacoinpaperwallet
 
 *If you are a merchant/business that accepts MAZA, please let us know and we'll add you to the list.*
 
+[Silk Bamboo Health](https://www.silkbamboohealth.com/)-  Reiki Energy Healing and balancing - 12 years experience
+
 ### Buy MAZA Promotional Items
 
 MAZA Hats & Memes Society OpenBazaar2 store: ob://QmcyDzhJDgkXpQxwJ1kNyYypQdNwC3S2VAWgdHjfo49Hdm - Here you can find a variety of MAZA swag including Hats, T-Shirts, stickers, & more!
