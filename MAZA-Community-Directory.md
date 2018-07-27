@@ -44,11 +44,11 @@ https://maza.news/
 
 ### Twitter
 
-[@MazaCoin](https://twitter.com/MazaCoin) - Official MAZA account 
+[@MazaCoin](https://twitter.com/MazaCoin)
 
-[@mazatribe](https://twitter.com/mazatribe) - The MAZA Community - that means YOU! :)
+[@mazatribe](https://twitter.com/mazatribe)
 
-[@mazaclubMZC](https://twitter.com/mazaclubMZC) - MAZA products & services
+[@mazaclubMZC](https://twitter.com/mazaclubMZC) 
 
 
 ### Facebook
