@@ -71,7 +71,7 @@ MAZA uses SHA-256D Proof-of-Work.
 
 ### **What is the current block reward?**
 
-The current block reward is 1,000.00 coins.
+The current block reward is 500.00 coins.
 
 ### **What is the targeted block interval?**
 
